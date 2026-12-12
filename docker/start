@@ -1,0 +1,32 @@
+#!/bin/sh
+set -eu
+umask 077
+data_dir=${DATA_DIR:-/data}
+mkdir -p "$data_dir"
+if [ ! -s "$data_dir"/secret_key_base ]; then
+  head -c 64 /dev/urandom | base64 | tr -d '\n' > "$data_dir"/secret_key_base.tmp
+  mv "$data_dir"/secret_key_base.tmp "$data_dir"/secret_key_base
+fi
+database="$data_dir/workspace.db"
+legacy="$data_dir/waesterpraxis.db"
+if [ -f "$legacy" ]; then
+  # Include committed WAL pages before moving a stopped installation.
+  if [ -e "$database" ] || [ -e "$database-wal" ] || [ -e "$database-shm" ]; then
+    echo "Found both legacy and Workspace databases. Check the volume before starting." >&2
+    exit 1
+  fi
+  # A rollback-journal database has no WAL pages and reports -1 for both counts.
+  case "$(sqlite3 "$legacy" 'PRAGMA wal_checkpoint(TRUNCATE);')" in
+    '0|0|0'|'0|-1|-1') ;;
+    *)
+      echo "Could not checkpoint the database. Close other connections and check the volume." >&2
+      exit 1
+      ;;
+  esac
+  mv "$legacy" "$database"
+fi
+# Set WAL once before the pool opens several connections to a new file.
+if [ ! -s "$database" ]; then
+  sqlite3 "$database" "PRAGMA journal_mode=WAL;" >/dev/null
+fi
+exec /app/bin/workspace start

@@ -1,0 +1,50 @@
+<.page title={@page_title} flash={@flash}>
+  <:actions><.link navigate={~p"/admin/roles"}>Alle Rollen</.link></:actions>
+  <.form
+    for={@form}
+    id="role-form"
+    method="post"
+    phx-submit="save"
+    phx-hook="Draft"
+    data-draft={@draft}
+    class="form-stack"
+    data-grants
+  >
+    <div class="role-fields">
+      <.input label="Rollenname" name="name" value={@form[:name].value} required maxlength="60" />
+      <.input
+        label="Beschreibung"
+        name="description"
+        type="textarea"
+        value={@form[:description].value}
+        rows="2"
+        maxlength="300"
+      />
+    </div>
+    <h2 class="inline-heading">
+      Berechtigungen
+      <.tooltip
+        id="rights-help"
+        text="Jedes Recht benötigt „Ansehen“ im selben Modul. Für die Zuweisung ist auch die Nutzerliste erforderlich."
+      />
+    </h2>
+    <fieldset :for={group <- @groups} class="permission-group">
+      <legend>{group.title}</legend>
+      <div class="permission-grid">
+        <.choice
+          :for={right <- group.rights}
+          name="permissions[]"
+          value={right.key}
+          data-requires={Enum.join(right.requires, " ")}
+          checked={right.key in @form[:permissions].value}
+        >
+          {right.label}
+        </.choice>
+      </div>
+    </fieldset>
+    <div class="actions">
+      <.button type="submit">Rolle speichern</.button>
+      <.link navigate={~p"/admin/roles"} data-discard={@draft}>Abbrechen</.link>
+    </div>
+  </.form>
+</.page>

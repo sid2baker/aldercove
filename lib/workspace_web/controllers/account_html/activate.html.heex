@@ -1,0 +1,56 @@
+<.page title={@page_title} flash={@flash} width={:narrow}>
+  <p :if={@mode == :setup && !@code} id="setup-help">
+    Erzeuge den Einrichtungslink im Terminal und öffne ihn innerhalb von 15 Minuten.
+    <code class="command">docker compose exec app bin/admin setup</code>
+  </p>
+  <noscript :if={@mode == :setup}>Aktiviere JavaScript, um den Einrichtungslink zu öffnen.</noscript>
+  <p :if={@mode == :reset}>
+    Einmalcode im Terminal erzeugen (15 Minuten gültig)
+    <code class="command">docker compose exec app bin/admin reset</code>
+  </p>
+  <p :if={@mode == :recover} id="recovery-help">
+    Bitte die Administration um einen persönlichen Link. Er gilt einmalig für 15 Minuten.
+  </p>
+  <.form for={%{}} action={@action} class="form-stack" hidden={@mode == :setup && !@code}>
+    <.input
+      :if={@mode != :reset}
+      type="email"
+      name="email"
+      value={@email}
+      label="E-Mail-Adresse"
+      required
+      maxlength="254"
+      autocomplete="username"
+    />
+    <input :if={@mode == :setup} type="hidden" name="code" id="code" value={@code} />
+    <.input
+      :if={@mode != :setup}
+      name="code"
+      value={@code}
+      label="Einmalcode"
+      required
+      autocomplete="one-time-code"
+      spellcheck="false"
+    />
+    <.input
+      type="password"
+      name="password"
+      label="Neues Passwort (12 bis 128 Zeichen)"
+      minlength="12"
+      maxlength="128"
+      required
+      autocomplete="new-password"
+    />
+    <.input
+      type="password"
+      name="password_confirmation"
+      label="Passwort wiederholen"
+      minlength="12"
+      maxlength="128"
+      required
+      autocomplete="new-password"
+    />
+    <.button type="submit">Passwort speichern</.button>
+  </.form>
+  <p :if={@mode != :setup} class="form-link"><.link href={~p"/login"}>Zur Anmeldung</.link></p>
+</.page>

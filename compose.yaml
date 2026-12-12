@@ -1,0 +1,28 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    environment:
+      DATA_ENCRYPTION_KEY: ${DATA_ENCRYPTION_KEY:?Set DATA_ENCRYPTION_KEY in .env}
+      APP_PRESET: ${APP_PRESET:-}
+      APP_URL: ${APP_URL:-http://localhost:4000}
+      BIND_ADDRESS: ${BIND_ADDRESS:-127.0.0.1}
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:4000:4000"
+    volumes:
+      - data:/data
+      - ./presets:/app/presets:ro
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: local
+      options:
+        max-size: "10m"
+        max-file: "5"
+
+volumes:
+  data:

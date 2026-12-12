@@ -1,0 +1,54 @@
+<.page title={@page_title} flash={@flash}>
+  <:actions><.link navigate={~p"/admin/users"}>Alle Nutzer</.link></:actions>
+  <p><strong>{@assignment.email}</strong> <span class="muted">#{@assignment.id}</span></p>
+  <.form
+    for={@form}
+    id="assignment-form"
+    method="post"
+    phx-submit="save"
+    phx-hook="Draft"
+    data-draft={@draft}
+    class="form-stack"
+  >
+    <fieldset class="permission-group">
+      <legend>Standardrolle</legend>
+      <div class="role-choices">
+        <.choice
+          :for={role <- [:member, :admin]}
+          type="radio"
+          name="base_role"
+          value={role}
+          checked={role == @assignment.base_role}
+          disabled={!@assignment.can_change_base_role}
+        >
+          {base_name(role)}
+          <span class="description">{base_description(role)}</span>
+        </.choice>
+      </div>
+    </fieldset>
+    <fieldset :if={@assignment.roles != []} class="permission-group">
+      <legend>Zusatzrollen</legend>
+      <div :for={role <- @assignment.roles} class="role-choices">
+        <.choice
+          name="roles[]"
+          value={role.id}
+          checked={role.id in @assignment.selected}
+        >
+          {role.name}
+          <span :if={role.description != ""} class="description">{role.description}</span>
+        </.choice>
+        <.grants permissions={role.permissions} />
+      </div>
+    </fieldset>
+    <p :if={@assignment.roles == [] && !@assignment.can_change_base_role}>
+      Keine zuweisbaren Zusatzrollen vorhanden.
+    </p>
+    <div class="actions">
+      <.button
+        type="submit"
+        disabled={@assignment.roles == [] && !@assignment.can_change_base_role}
+      >Zuweisung speichern</.button>
+      <.link navigate={~p"/admin/users"} data-discard={@draft}>Abbrechen</.link>
+    </div>
+  </.form>
+</.page>

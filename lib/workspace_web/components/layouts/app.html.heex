@@ -1,0 +1,26 @@
+<div id="connection-status" class="page" role="status">
+  <.notice>Verbindung unterbrochen. Neuer Versuch läuft …</.notice>
+</div>
+<div
+  id="workspace"
+  phx-hook="Workspace"
+  data-deadline={@deadline}
+  data-remaining={@deadline && @deadline - System.system_time(:millisecond)}
+>
+  <header class="app-header">
+    <.brand branding={@branding} />
+    <nav :if={length(@modules) > 1} aria-label="Module">
+      <.link
+        :for={item <- @modules}
+        navigate={item.path}
+        aria-current={if @current_module == item.id, do: "page"}
+      >
+        <.icon :if={item[:icon]} name={item.icon} /> {item.title}
+      </.link>
+    </nav>
+    <.form for={%{}} action={~p"/logout"}>
+      <.button variant={:text} type="submit"><.icon name={:logout} /> Abmelden</.button>
+    </.form>
+  </header>
+  {@inner_content}
+</div>
