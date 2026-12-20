@@ -1,2 +1,2 @@
-ExUnit.start(capture_log: true)
-Ecto.Adapters.SQL.Sandbox.mode(Workspace.Repo, :manual)
+ExUnit.start()
+Ecto.Migrator.run(Aldercove.Repo, :up, all: true, log: false)

@@ -1,6 +1,1 @@
-[
-  import_deps: [:ecto, :ecto_sql, :phoenix],
-  subdirectories: ["priv/*/migrations"],
-  plugins: [Phoenix.LiveView.HTMLFormatter],
-  inputs: ["*.{heex,ex,exs}", "{config,lib,test}/**/*.{heex,ex,exs}"]
-]
+[import_deps: [:ash, :ash_sqlite, :mishka_gervaz], inputs: ["mix.exs","{lib,config,priv,test}/**/*.{ex,exs}"]]

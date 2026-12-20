@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Language: de\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Load More"
+msgstr "Mehr laden"
+
+msgid "Load earlier"
+msgstr "Vorherige laden"
+
+msgid "Loading..."
+msgstr "Wird geladen …"
+
+msgid "Loading…"
+msgstr "Wird geladen …"
+
+msgid "No data"
+msgstr "Keine Einträge"
+
+msgid "Failed to load data"
+msgstr "Daten konnten nicht geladen werden"
+
+msgid "Error loading data"
+msgstr "Fehler beim Laden"
+
+msgid "Retry"
+msgstr "Erneut versuchen"
+
+msgid "Showing %{first}–%{last} of %{total}"
+msgstr "Einträge %{first}–%{last} von %{total}"
+
+msgid "Showing 0 of %{total}"
+msgstr "0 von %{total} Einträgen"
+
+msgid "Actions"
+msgstr "Aktionen"
+
+msgid "Working…"
+msgstr "Wird ausgeführt …"
+
+msgid "%{count} selected"
+msgstr "%{count} ausgewählt"
+
+msgid "Clear selection"
+msgstr "Auswahl aufheben"
+
+msgid "Select all"
+msgstr "Alle auswählen"
+
+msgid "All except %{count} selected"
+msgstr "Alle außer %{count} ausgewählt"
+
+msgid "All selected"
+msgstr "Alle ausgewählt"
+
+msgid "All %{count} selected"
+msgstr "Alle %{count} ausgewählt"
+
+msgid "%{count} selected, %{hidden} hidden by the filters"
+msgstr "%{count} ausgewählt, %{hidden} durch Filter ausgeblendet"

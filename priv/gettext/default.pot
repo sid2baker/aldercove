@@ -1,0 +1,1752 @@
+## This file is a PO Template file.
+##
+## "msgid"s here are often extracted from source code.
+## Add new messages manually only if they're dynamic
+## messages that can't be statically extracted.
+##
+## Run "mix gettext.extract" to bring this file up to
+## date. Leave "msgstr"s empty as changing them here has no
+## effect: edit them in PO (.po) files instead.
+#
+msgid ""
+msgstr ""
+
+#: lib/web/table_cells.ex:82
+#, elixir-autogen, elixir-format
+msgid "Account activated"
+msgstr ""
+
+#: lib/web/table_cells.ex:88
+#, elixir-autogen, elixir-format
+msgid "Account disabled"
+msgstr ""
+
+#: lib/web/table_cells.ex:89
+#, elixir-autogen, elixir-format
+msgid "Account enabled"
+msgstr ""
+
+#: lib/web/applications.ex:32
+#, elixir-autogen, elixir-format
+msgid "Accounts"
+msgstr ""
+
+#: lib/web/workspace_live.ex:91
+#, elixir-autogen, elixir-format
+msgid "Action failed. Check your permissions and try again."
+msgstr ""
+
+#: lib/web/login_controller.ex:141
+#, elixir-autogen, elixir-format
+msgid "Activate or recover an account"
+msgstr ""
+
+#: lib/web/table_cells.ex:64
+#, elixir-autogen, elixir-format
+msgid "Active"
+msgstr ""
+
+#: lib/web/table_cells.ex:61
+#, elixir-autogen, elixir-format
+msgid "Administrator"
+msgstr ""
+
+#: lib/aldercove/account.ex:132
+#: lib/web/table_cells.ex:73
+#: lib/web/workspace_live.ex:203
+#, elixir-autogen, elixir-format
+msgid "Assign roles"
+msgstr ""
+
+#: lib/aldercove/account.ex:39
+#: lib/web/workspace_live.ex:206
+#: lib/web/workspace_live.ex:218
+#, elixir-autogen, elixir-format
+msgid "Base role"
+msgstr ""
+
+#: lib/web/workspace_live.ex:183
+#: lib/web/workspace_live.ex:201
+#, elixir-autogen, elixir-format
+msgid "Close"
+msgstr ""
+
+#: lib/web/workspace_live.ex:227
+#, elixir-autogen, elixir-format
+msgid "Create role"
+msgstr ""
+
+#: lib/web/workspace_live.ex:182
+#, elixir-autogen, elixir-format
+msgid "Deliver this code privately. It is shown only once."
+msgstr ""
+
+#: lib/aldercove/account.ex:109
+#, elixir-autogen, elixir-format
+msgid "Disable"
+msgstr ""
+
+#: lib/web/table_cells.ex:69
+#, elixir-autogen, elixir-format
+msgid "Disable accounts"
+msgstr ""
+
+#: lib/web/table_cells.ex:65
+#, elixir-autogen, elixir-format
+msgid "Disabled"
+msgstr ""
+
+#: lib/aldercove/account.ex:34
+#: lib/web/login_controller.ex:144
+#: lib/web/workspace_live.ex:174
+#: lib/web/workspace_live.ex:196
+#, elixir-autogen, elixir-format
+msgid "Email"
+msgstr ""
+
+#: lib/web/table_cells.ex:84
+#, elixir-autogen, elixir-format
+msgid "Invitation issued"
+msgstr ""
+
+#: lib/web/table_cells.ex:85
+#, elixir-autogen, elixir-format
+msgid "Invitation renewed"
+msgstr ""
+
+#: lib/web/table_cells.ex:87
+#, elixir-autogen, elixir-format
+msgid "Invitation revoked"
+msgstr ""
+
+#: lib/web/workspace_live.ex:197
+#, elixir-autogen, elixir-format
+msgid "Invite"
+msgstr ""
+
+#: lib/web/table_cells.ex:67
+#, elixir-autogen, elixir-format
+msgid "Invite members"
+msgstr ""
+
+#: lib/aldercove/account.ex:94
+#, elixir-autogen, elixir-format
+msgid "Issue recovery code"
+msgstr ""
+
+#: lib/web/table_cells.ex:70
+#, elixir-autogen, elixir-format
+msgid "Issue recovery codes"
+msgstr ""
+
+#: lib/web/table_cells.ex:23
+#, elixir-autogen, elixir-format
+msgid "Local operator"
+msgstr ""
+
+#: lib/web/table_cells.ex:72
+#, elixir-autogen, elixir-format
+msgid "Manage roles"
+msgstr ""
+
+#: lib/web/table_cells.ex:62
+#, elixir-autogen, elixir-format
+msgid "Member"
+msgstr ""
+
+#: lib/web/login_controller.ex:145
+#, elixir-autogen, elixir-format
+msgid "New password (12–128 characters)"
+msgstr ""
+
+#: lib/web/login_controller.ex:143
+#, elixir-autogen, elixir-format
+msgid "One-time code"
+msgstr ""
+
+#: lib/web/workspace_live.ex:188
+#, elixir-autogen, elixir-format
+msgid "Organization name"
+msgstr ""
+
+#: lib/web/table_cells.ex:92
+#, elixir-autogen, elixir-format
+msgid "Organization renamed"
+msgstr ""
+
+#: lib/web/table_cells.ex:60
+#, elixir-autogen, elixir-format
+msgid "Owner"
+msgstr ""
+
+#: lib/web/table_cells.ex:81
+#, elixir-autogen, elixir-format
+msgid "Owner reset requested"
+msgstr ""
+
+#: lib/web/login_controller.ex:145
+#, elixir-autogen, elixir-format
+msgid "Password"
+msgstr ""
+
+#: lib/web/table_cells.ex:83
+#, elixir-autogen, elixir-format
+msgid "Password reset"
+msgstr ""
+
+#: lib/web/medication_live.ex:507
+#: lib/web/table_cells.ex:63
+#, elixir-autogen, elixir-format
+msgid "Pending"
+msgstr ""
+
+#: lib/aldercove/account.ex:122
+#, elixir-autogen, elixir-format
+msgid "Reactivate"
+msgstr ""
+
+#: lib/web/table_cells.ex:86
+#, elixir-autogen, elixir-format
+msgid "Recovery requested"
+msgstr ""
+
+#: lib/aldercove/account.ex:63
+#, elixir-autogen, elixir-format
+msgid "Renew"
+msgstr ""
+
+#: lib/web/login_controller.ex:139
+#, elixir-autogen, elixir-format
+msgid "Request failed. Check your details or try again later."
+msgstr ""
+
+#: lib/aldercove/account.ex:78
+#, elixir-autogen, elixir-format
+msgid "Revoke"
+msgstr ""
+
+#: lib/web/table_cells.ex:68
+#, elixir-autogen, elixir-format
+msgid "Revoke invitations"
+msgstr ""
+
+#: lib/web/table_cells.ex:91
+#, elixir-autogen, elixir-format
+msgid "Role created"
+msgstr ""
+
+#: lib/web/workspace_live.ex:229
+#, elixir-autogen, elixir-format
+msgid "Role name"
+msgstr ""
+
+#: lib/web/table_cells.ex:90
+#, elixir-autogen, elixir-format
+msgid "Roles assigned"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:139
+#: lib/web/workspace_live.ex:177
+#: lib/web/workspace_live.ex:189
+#: lib/web/workspace_live.ex:211
+#: lib/web/workspace_live.ex:231
+#, elixir-autogen, elixir-format
+msgid "Save"
+msgstr ""
+
+#: lib/web/workspace_live.ex:86
+#, elixir-autogen, elixir-format
+msgid "Saved"
+msgstr ""
+
+#: lib/web/login_controller.ex:148
+#, elixir-autogen, elixir-format
+msgid "Set password"
+msgstr ""
+
+#: lib/web/table_cells.ex:80
+#, elixir-autogen, elixir-format
+msgid "Setup started"
+msgstr ""
+
+#: lib/web/login_controller.ex:141
+#: lib/web/login_controller.ex:148
+#, elixir-autogen, elixir-format
+msgid "Sign in"
+msgstr ""
+
+#: lib/web/applications.ex:91
+#, elixir-autogen, elixir-format
+msgid "Sign out"
+msgstr ""
+
+#: lib/web/table_cells.ex:66
+#, elixir-autogen, elixir-format
+msgid "View accounts"
+msgstr ""
+
+#: lib/web/table_cells.ex:74
+#, elixir-autogen, elixir-format
+msgid "View activity"
+msgstr ""
+
+#: lib/web/table_cells.ex:71
+#, elixir-autogen, elixir-format
+msgid "View roles"
+msgstr ""
+
+#: lib/web/table_cells.ex:59
+#, elixir-autogen, elixir-format
+msgid "Credentials changed"
+msgstr ""
+
+#: lib/web/workspace_live.ex:175
+#, elixir-autogen, elixir-format
+msgid "Current password"
+msgstr ""
+
+#: lib/web/workspace_live.ex:176
+#, elixir-autogen, elixir-format
+msgid "New password (optional)"
+msgstr ""
+
+#: lib/aldercove/event.ex:27
+#, elixir-autogen, elixir-format
+msgid "Action"
+msgstr ""
+
+#: lib/aldercove/event.ex:33
+#, elixir-autogen, elixir-format
+msgid "Actor"
+msgstr ""
+
+#: lib/aldercove/account.ex:45
+#: lib/aldercove/medication/plan.ex:44
+#, elixir-autogen, elixir-format
+msgid "Status"
+msgstr ""
+
+#: lib/aldercove/event.ex:39
+#, elixir-autogen, elixir-format
+msgid "Subject"
+msgstr ""
+
+#: lib/aldercove/event.ex:22
+#, elixir-autogen, elixir-format
+msgid "Time"
+msgstr ""
+
+#: lib/web/workspace_live.ex:219
+#, elixir-autogen, elixir-format
+msgid "Access to all applications"
+msgstr ""
+
+#: lib/web/applications.ex:47
+#, elixir-autogen, elixir-format
+msgid "Activity"
+msgstr ""
+
+#: lib/web/applications.ex:98
+#: lib/web/applications.ex:99
+#: lib/web/medication_live.ex:513
+#: lib/web/workspace_live.ex:156
+#, elixir-autogen, elixir-format
+msgid "Applications"
+msgstr ""
+
+#: lib/web/applications.ex:55
+#, elixir-autogen, elixir-format
+msgid "Change the name shown across your workspace."
+msgstr ""
+
+#: lib/web/applications.ex:69
+#, elixir-autogen, elixir-format
+msgid "My profile"
+msgstr ""
+
+#: lib/web/applications.ex:54
+#: lib/web/table_cells.ex:32
+#, elixir-autogen, elixir-format
+msgid "Organization"
+msgstr ""
+
+#: lib/web/workspace_live.ex:220
+#, elixir-autogen, elixir-format
+msgid "Profile and assigned permissions"
+msgstr ""
+
+#: lib/web/applications.ex:48
+#, elixir-autogen, elixir-format
+msgid "Review who made changes and when."
+msgstr ""
+
+#: lib/web/applications.ex:40
+#, elixir-autogen, elixir-format
+msgid "Roles"
+msgstr ""
+
+#: lib/web/applications.ex:41
+#, elixir-autogen, elixir-format
+msgid "See which permissions each role grants."
+msgstr ""
+
+#: lib/web/applications.ex:33
+#, elixir-autogen, elixir-format
+msgid "View members and pending invitations."
+msgstr ""
+
+#: lib/web/cleanup.ex:78
+#: lib/web/scan_editor/components.ex:138
+#: lib/web/scan_editor/components.ex:447
+#, elixir-autogen, elixir-format
+msgid "Cancel"
+msgstr ""
+
+#: lib/web/scan_editor/recognition.ex:172
+#, elixir-autogen, elixir-format
+msgid "Could not read the selection. Try again or enter the text manually."
+msgstr ""
+
+#: lib/web/medication_live.ex:533
+#, elixir-autogen, elixir-format
+msgid "Inbox"
+msgstr ""
+
+#: lib/web/applications.ex:19
+#, elixir-autogen, elixir-format
+msgid "Manage your profile and workspace preferences."
+msgstr ""
+
+#: lib/web/medication_live.ex:542
+#: lib/web/medication_live.ex:557
+#, elixir-autogen, elixir-format
+msgid "Newer"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:511
+#, elixir-autogen, elixir-format
+msgid "Next"
+msgstr ""
+
+#: lib/web/scan_editor/recognition.ex:176
+#, elixir-autogen, elixir-format
+msgid "No text found. Try a different area."
+msgstr ""
+
+#: lib/web/medication_live.ex:543
+#: lib/web/medication_live.ex:558
+#, elixir-autogen, elixir-format
+msgid "Older"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:507
+#, elixir-autogen, elixir-format
+msgid "Previous"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:136
+#: lib/web/scan_editor/components.ex:557
+#, elixir-autogen, elixir-format
+msgid "Reading…"
+msgstr ""
+
+#: lib/web/table_cells.ex:79
+#, elixir-autogen, elixir-format
+msgid "Review scans"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:201
+#, elixir-autogen, elixir-format
+msgid "Scanned page"
+msgstr ""
+
+#: lib/web/table_cells.ex:22
+#, elixir-autogen, elixir-format
+msgid "Scanner"
+msgstr ""
+
+#: lib/web/applications.ex:18
+#: lib/web/applications.ex:99
+#: lib/web/workspace_live.ex:157
+#, elixir-autogen, elixir-format
+msgid "Settings"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:378
+#, elixir-autogen, elixir-format
+msgid "Add item"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:372
+#, elixir-autogen, elixir-format
+msgid "Remove item %{number}"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:322
+#, elixir-autogen, elixir-format
+msgid "Review items"
+msgstr ""
+
+#: lib/web/applications.ex:70
+#, elixir-autogen, elixir-format
+msgid "Change your language, email address and password."
+msgstr ""
+
+#: lib/aldercove/account.ex:106
+#, elixir-autogen, elixir-format
+msgid "Disable this account and end its sessions?"
+msgstr ""
+
+#: lib/aldercove/account.ex:91
+#, elixir-autogen, elixir-format
+msgid "Issue a new recovery code?"
+msgstr ""
+
+#: lib/web/workspace_live.ex:163
+#, elixir-autogen, elixir-format
+msgid "Language"
+msgstr ""
+
+#: lib/aldercove/account.ex:60
+#, elixir-autogen, elixir-format
+msgid "Renew this invitation and invalidate the previous code?"
+msgstr ""
+
+#: lib/aldercove/account.ex:75
+#, elixir-autogen, elixir-format
+msgid "Revoke this invitation?"
+msgstr ""
+
+#: lib/web/workspace_live.ex:169
+#, elixir-autogen, elixir-format
+msgid "Save language"
+msgstr ""
+
+#: lib/web/table_cells.ex:54
+#, elixir-autogen, elixir-format
+msgid "Document received"
+msgstr ""
+
+#: lib/web/table_cells.ex:58
+#, elixir-autogen, elixir-format
+msgid "Scan review saved"
+msgstr ""
+
+#: lib/web/table_cells.ex:24
+#: lib/web/table_cells.ex:33
+#, elixir-autogen, elixir-format
+msgid "Account"
+msgstr ""
+
+#: lib/web/table_cells.ex:30
+#, elixir-autogen, elixir-format
+msgid "Document"
+msgstr ""
+
+#: lib/web/table_cells.ex:31
+#, elixir-autogen, elixir-format
+msgid "Role"
+msgstr ""
+
+#: lib/web/scan_editor/recognition.ex:160
+#, elixir-autogen, elixir-format
+msgid "Reading the page timed out. Try again or upload a smaller scan."
+msgstr ""
+
+#: lib/web/scan_editor/recognition.ex:166
+#, elixir-autogen, elixir-format
+msgid "The scanner is busy or unavailable. Try again in a moment."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:329
+#, elixir-autogen, elixir-format
+msgid "Clear all"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:327
+#, elixir-autogen, elixir-format
+msgid "Clear all items and highlights from this scan?"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:135
+#, elixir-autogen, elixir-format
+msgid "Read again"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:10
+#, elixir-autogen, elixir-format
+msgid "English"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:12
+#, elixir-autogen, elixir-format
+msgid "English + German"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:11
+#, elixir-autogen, elixir-format
+msgid "German"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:634
+#, elixir-autogen, elixir-format
+msgid "Recognition language"
+msgstr ""
+
+#: lib/web/medication_live.ex:575
+#, elixir-autogen, elixir-format
+msgid "Add entry"
+msgstr ""
+
+#: lib/web/medication_live.ex:629
+#, elixir-autogen, elixir-format
+msgid "Assign patient"
+msgstr ""
+
+#: lib/web/cleanup.ex:57
+#: lib/web/medication_live.ex:515
+#: lib/web/medication_live.ex:552
+#, elixir-autogen, elixir-format
+msgid "Case %{id}"
+msgstr ""
+
+#: lib/web/medication_live.ex:574
+#, elixir-autogen, elixir-format
+msgid "Check for missing rows. Add any medication that recognition missed."
+msgstr ""
+
+#: lib/web/medication_live.ex:441
+#, elixir-autogen, elixir-format
+msgid "Check the patient details and reload if this case changed."
+msgstr ""
+
+#: lib/web/medication_live.ex:623
+#, elixir-autogen, elixir-format
+msgid "Confirm entry"
+msgstr ""
+
+#: lib/web/medication_live.ex:504
+#, elixir-autogen, elixir-format
+msgid "Confirmed"
+msgstr ""
+
+#: lib/web/medication_live.ex:635
+#, elixir-autogen, elixir-format
+msgid "Could not read the file. Enter the details manually."
+msgstr ""
+
+#: lib/web/medication_live.ex:637
+#, elixir-autogen, elixir-format
+msgid "Date of birth"
+msgstr ""
+
+#: lib/web/medication_fields.ex:46
+#, elixir-autogen, elixir-format
+msgid "Dosage"
+msgstr ""
+
+#: lib/web/medication_fields.ex:44
+#, elixir-autogen, elixir-format
+msgid "Dosage form"
+msgstr ""
+
+#: lib/web/medication_live.ex:625
+#, elixir-autogen, elixir-format
+msgid "Exclude row"
+msgstr ""
+
+#: lib/web/medication_live.ex:506
+#, elixir-autogen, elixir-format
+msgid "Excluded"
+msgstr ""
+
+#: lib/web/medication_live.ex:638
+#, elixir-autogen, elixir-format
+msgid "I verified the patient and all included entries against the source."
+msgstr ""
+
+#: lib/web/medication_fields.ex:47
+#, elixir-autogen, elixir-format
+msgid "Instructions"
+msgstr ""
+
+#: lib/web/medication_live.ex:595
+#, elixir-autogen, elixir-format
+msgid "Manual entry"
+msgstr ""
+
+#: lib/web/medication_live.ex:645
+#, elixir-autogen, elixir-format
+msgid "Medication draft · For review only"
+msgstr ""
+
+#: lib/web/applications.ex:10
+#: lib/web/medication_live.ex:514
+#: lib/web/medication_live.ex:515
+#: lib/web/table_cells.ex:29
+#, elixir-autogen, elixir-format
+msgid "Medication plan"
+msgstr ""
+
+#: lib/web/table_cells.ex:56
+#, elixir-autogen, elixir-format
+msgid "Medication plan updated"
+msgstr ""
+
+#: lib/web/medication_live.ex:520
+#, elixir-autogen, elixir-format
+msgid "New case"
+msgstr ""
+
+#: lib/web/medication_live.ex:548
+#, elixir-autogen, elixir-format
+msgid "No cases yet."
+msgstr ""
+
+#: lib/web/medication_live.ex:601
+#, elixir-autogen, elixir-format
+msgid "No local match. Check the catalog or enter the package manually."
+msgstr ""
+
+#: lib/web/medication_live.ex:634
+#, elixir-autogen, elixir-format
+msgid "Optional text file with name and birth date on separate lines"
+msgstr ""
+
+#: lib/web/medication_fields.ex:45
+#, elixir-autogen, elixir-format
+msgid "Package / PZN"
+msgstr ""
+
+#: lib/web/table_cells.ex:57
+#, elixir-autogen, elixir-format
+msgid "Patient assignment confirmed"
+msgstr ""
+
+#: lib/web/medication_live.ex:636
+#, elixir-autogen, elixir-format
+msgid "Patient name"
+msgstr ""
+
+#: lib/web/medication_live.ex:639
+#, elixir-autogen, elixir-format
+msgid "Preview draft"
+msgstr ""
+
+#: lib/web/medication_live.ex:657
+#, elixir-autogen, elixir-format
+msgid "Print draft"
+msgstr ""
+
+#: lib/web/medication_live.ex:547
+#, elixir-autogen, elixir-format
+msgid "Recent cases"
+msgstr ""
+
+#: lib/web/medication_live.ex:527
+#, elixir-autogen, elixir-format
+msgid "Remove"
+msgstr ""
+
+#: lib/web/medication_live.ex:658
+#, elixir-autogen, elixir-format
+msgid "Return to review"
+msgstr ""
+
+#: lib/web/medication_live.ex:586
+#, elixir-autogen, elixir-format
+msgid "Review entry %{n} of %{total}"
+msgstr ""
+
+#: lib/web/table_cells.ex:55
+#, elixir-autogen, elixir-format
+msgid "Review medication plans"
+msgstr ""
+
+#: lib/web/medication_live.ex:624
+#, elixir-autogen, elixir-format
+msgid "Save as unclear"
+msgstr ""
+
+#: lib/web/medication_live.ex:568
+#, elixir-autogen, elixir-format
+msgid "Screenshot"
+msgstr ""
+
+#: lib/web/medication_live.ex:600
+#, elixir-autogen, elixir-format
+msgid "Search"
+msgstr ""
+
+#: lib/web/medication_live.ex:597
+#, elixir-autogen, elixir-format
+msgid "Search local packages by name or PZN"
+msgstr ""
+
+#: lib/web/medication_fields.ex:43
+#, elixir-autogen, elixir-format
+msgid "Strength"
+msgstr ""
+
+#: lib/web/medication_live.ex:505
+#: lib/web/table_cells.ex:16
+#, elixir-autogen, elixir-format
+msgid "Unclear"
+msgstr ""
+
+#: lib/web/medication_live.ex:368
+#, elixir-autogen, elixir-format
+msgid "Confirm, exclude or save this entry before continuing."
+msgstr ""
+
+#: lib/web/medication_live.ex:528
+#, elixir-autogen, elixir-format
+msgid "Check the format and size."
+msgstr ""
+
+#: lib/web/medication_live.ex:465
+#, elixir-autogen, elixir-format
+msgid "Could not open the files. Check the format and size."
+msgstr ""
+
+#: lib/web/medication_live.ex:317
+#: lib/web/scan_editor/components.ex:183
+#, elixir-autogen, elixir-format
+msgid "Could not open this scan."
+msgstr ""
+
+#: lib/web/medication_live.ex:565
+#, elixir-autogen, elixir-format
+msgid "Edit selections"
+msgstr ""
+
+#: lib/web/medication_live.ex:530
+#, elixir-autogen, elixir-format
+msgid "Open files"
+msgstr ""
+
+#: lib/web/medication_live.ex:534
+#, elixir-autogen, elixir-format
+msgid "Opening a scan copies the full file into a new medication case."
+msgstr ""
+
+#: lib/web/medication_live.ex:530
+#, elixir-autogen, elixir-format
+msgid "Opening…"
+msgstr ""
+
+#: lib/web/medication_live.ex:566
+#: lib/web/scan_editor/components.ex:174
+#: lib/web/scan_editor/components.ex:341
+#: lib/web/scan_editor/components.ex:404
+#: lib/web/scan_editor/components.ex:551
+#, elixir-autogen, elixir-format
+msgid "Page %{number}"
+msgstr ""
+
+#: lib/web/medication_live.ex:521
+#, elixir-autogen, elixir-format
+msgid "Paste screenshots or open images and PDFs. Drag over the text you want to read."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:379
+#, elixir-autogen, elixir-format
+msgid "Review entries"
+msgstr ""
+
+#: lib/web/medication_live.ex:280
+#, elixir-autogen, elixir-format
+msgid "Select at least one entry. Reload if this case changed."
+msgstr ""
+
+#: lib/web/medication_live.ex:524
+#, elixir-autogen, elixir-format
+msgid "Up to 8 files, 20 MiB in total."
+msgstr ""
+
+#: lib/web/applications.ex:12
+#, elixir-autogen, elixir-format
+msgid "Select medication from scans and PDFs, review entries and print a draft."
+msgstr ""
+
+#: lib/web/cleanup.ex:74
+#, elixir-autogen, elixir-format
+msgid "And %{count} more."
+msgstr ""
+
+#: lib/web/cleanup.ex:72
+#, elixir-autogen, elixir-format
+msgid "Before %{date} at midnight UTC"
+msgstr ""
+
+#: lib/aldercove/medication/plan.ex:34
+#, elixir-autogen, elixir-format
+msgid "Case ID"
+msgstr ""
+
+#: lib/web/cleanup.ex:75
+#, elixir-autogen, elixir-format
+msgid "Case files, reviews and patient assignments will be deleted. Inbox scans will remain."
+msgstr ""
+
+#: lib/web/cleanup.ex:52
+#, elixir-autogen, elixir-format
+msgid "Check your selection and permissions."
+msgstr ""
+
+#: lib/web/applications.ex:62
+#, elixir-autogen, elixir-format
+msgid "Data management"
+msgstr ""
+
+#: lib/aldercove/medication/plan.ex:60
+#: lib/aldercove/scanning/document.ex:61
+#: lib/web/medication_live.ex:540
+#: lib/web/medication_live.ex:555
+#, elixir-autogen, elixir-format
+msgid "Delete"
+msgstr ""
+
+#: lib/web/cleanup.ex:71
+#: lib/web/table_cells.ex:76
+#, elixir-autogen, elixir-format
+msgid "Delete medication cases"
+msgstr ""
+
+#: lib/web/cleanup.ex:79
+#, elixir-autogen, elixir-format
+msgid "Delete permanently"
+msgstr ""
+
+#: lib/web/cleanup.ex:71
+#: lib/web/table_cells.ex:75
+#, elixir-autogen, elixir-format
+msgid "Delete scans"
+msgstr ""
+
+#: lib/web/applications.ex:63
+#, elixir-autogen, elixir-format
+msgid "Delete scans and medication cases."
+msgstr ""
+
+#: lib/aldercove/medication/plan.ex:72
+#: lib/aldercove/scanning/document.ex:73
+#, elixir-autogen, elixir-format
+msgid "Delete selected"
+msgstr ""
+
+#: lib/web/cleanup.ex:26
+#, elixir-autogen, elixir-format
+msgid "Deleted (%{count})"
+msgstr ""
+
+#: lib/web/cleanup.ex:79
+#, elixir-autogen, elixir-format
+msgid "Deleting…"
+msgstr ""
+
+#: lib/aldercove/scanning/document.ex:36
+#, elixir-autogen, elixir-format
+msgid "Filename"
+msgstr ""
+
+#: lib/web/table_cells.ex:17
+#, elixir-autogen, elixir-format
+msgid "In review"
+msgstr ""
+
+#: lib/aldercove/medication/plan.ex:39
+#, elixir-autogen, elixir-format
+msgid "Last updated (UTC)"
+msgstr ""
+
+#: lib/web/cleanup.ex:63
+#, elixir-autogen, elixir-format
+msgid "Last updated before (UTC)"
+msgstr ""
+
+#: lib/web/table_cells.ex:78
+#, elixir-autogen, elixir-format
+msgid "Medication case deleted"
+msgstr ""
+
+#: lib/web/workspace_live.ex:240
+#, elixir-autogen, elixir-format
+msgid "Medication cases"
+msgstr ""
+
+#: lib/web/cleanup.ex:40
+#, elixir-autogen, elixir-format
+msgid "No matching records."
+msgstr ""
+
+#: lib/web/cleanup.ex:27
+#, elixir-autogen, elixir-format
+msgid "Nothing was deleted. Check access and review the selection again."
+msgstr ""
+
+#: lib/web/cleanup.ex:75
+#, elixir-autogen, elixir-format
+msgid "Original files and scan reviews will be deleted. Medication cases will remain."
+msgstr ""
+
+#: lib/web/table_cells.ex:13
+#, elixir-autogen, elixir-format
+msgid "Patient assigned"
+msgstr ""
+
+#: lib/aldercove/scanning/document.ex:41
+#, elixir-autogen, elixir-format
+msgid "Received (UTC)"
+msgstr ""
+
+#: lib/web/cleanup.ex:63
+#, elixir-autogen, elixir-format
+msgid "Received before (UTC)"
+msgstr ""
+
+#: lib/web/cleanup.ex:66
+#, elixir-autogen, elixir-format
+msgid "Review for deletion"
+msgstr ""
+
+#: lib/web/table_cells.ex:15
+#, elixir-autogen, elixir-format
+msgid "Reviewed"
+msgstr ""
+
+#: lib/web/table_cells.ex:77
+#, elixir-autogen, elixir-format
+msgid "Scan deleted"
+msgstr ""
+
+#: lib/web/workspace_live.ex:235
+#, elixir-autogen, elixir-format
+msgid "Scans"
+msgstr ""
+
+#: lib/web/table_cells.ex:14
+#, elixir-autogen, elixir-format
+msgid "Selecting"
+msgstr ""
+
+#: lib/aldercove/scanning/document.ex:46
+#, elixir-autogen, elixir-format
+msgid "Size"
+msgstr ""
+
+#: lib/web/cleanup.ex:76
+#, elixir-autogen, elixir-format
+msgid "This cannot be undone."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:587
+#, elixir-autogen, elixir-format
+msgid "Black and white"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:585
+#, elixir-autogen, elixir-format
+msgid "Color"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:580
+#, elixir-autogen, elixir-format
+msgid "Color mode"
+msgstr ""
+
+#: lib/web/scan_editor/pages.ex:384
+#, elixir-autogen, elixir-format
+msgid "Could not determine orientation. Rotate the page manually."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:569
+#, elixir-autogen, elixir-format
+msgid "Fine rotation"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:586
+#, elixir-autogen, elixir-format
+msgid "Grayscale"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:566
+#, elixir-autogen, elixir-format
+msgid "Reset page"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:564
+#, elixir-autogen, elixir-format
+msgid "Rotate left"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:565
+#, elixir-autogen, elixir-format
+msgid "Rotate right"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:597
+#, elixir-autogen, elixir-format
+msgid "Threshold"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:584
+#, elixir-autogen, elixir-format
+msgid "Automatic contrast"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:610
+#, elixir-autogen, elixir-format
+msgid "Optimize automatically"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:553
+#, elixir-autogen, elixir-format
+msgid "Straightening and optimizing page…"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:420
+#, elixir-autogen, elixir-format
+msgid "Clear lines"
+msgstr ""
+
+#: lib/web/medication_fields.ex:66
+#: lib/web/scan_editor/components.ex:410
+#, elixir-autogen, elixir-format
+msgid "Column"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:419
+#, elixir-autogen, elixir-format
+msgid "Detect lines"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:429
+#, elixir-autogen, elixir-format
+msgid "Gap sensitivity"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:405
+#, elixir-autogen, elixir-format
+msgid "Page layout"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:261
+#, elixir-autogen, elixir-format
+msgid "Remove line"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:409
+#, elixir-autogen, elixir-format
+msgid "Row"
+msgstr ""
+
+#: lib/web/scan_editor.ex:359
+#, elixir-autogen, elixir-format
+msgid "Too many cells. Select a smaller area or remove separators."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:454
+#: lib/web/scan_editor/components.ex:470
+#, elixir-autogen, elixir-format
+msgid "Replace the entries from this crop with a new reading?"
+msgstr ""
+
+#: lib/web/medication_fields.ex:48
+#, elixir-autogen, elixir-format
+msgid "Active ingredient"
+msgstr ""
+
+#: lib/web/medication_fields.ex:49
+#, elixir-autogen, elixir-format
+msgid "Active ingredient %{number}"
+msgstr ""
+
+#: lib/web/medication_live.ex:614
+#, elixir-autogen, elixir-format
+msgid "Additional information"
+msgstr ""
+
+#: lib/web/medication_fields.ex:58
+#, elixir-autogen, elixir-format
+msgid "As needed"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:342
+#, elixir-autogen, elixir-format
+msgid "Assign columns for this crop"
+msgstr ""
+
+#: lib/web/scan_editor.ex:247
+#, elixir-autogen, elixir-format
+msgid "Assign each field only once per crop."
+msgstr ""
+
+#: lib/web/medication_live.ex:604
+#, elixir-autogen, elixir-format
+msgid "Check differences in %{fields}"
+msgstr ""
+
+#: lib/web/medication_live.ex:423
+#, elixir-autogen, elixir-format
+msgid "Check the medication, dosage and PZN. Reload if another reviewer changed this case."
+msgstr ""
+
+#: lib/web/medication_fields.ex:42
+#, elixir-autogen, elixir-format
+msgid "Combined description"
+msgstr ""
+
+#: lib/web/medication_fields.ex:60
+#, elixir-autogen, elixir-format
+msgid "Day of week"
+msgstr ""
+
+#: lib/web/medication_fields.ex:51
+#, elixir-autogen, elixir-format
+msgid "Dosage unit"
+msgstr ""
+
+#: lib/web/medication_fields.ex:57
+#, elixir-autogen, elixir-format
+msgid "End date"
+msgstr ""
+
+#: lib/web/medication_fields.ex:63
+#, elixir-autogen, elixir-format
+msgid "Evening"
+msgstr ""
+
+#: lib/web/medication_live.ex:614
+#, elixir-autogen, elixir-format
+msgid "Further ingredients"
+msgstr ""
+
+#: lib/web/medication_fields.ex:38
+#: lib/web/medication_fields.ex:65
+#, elixir-autogen, elixir-format
+msgid "Ignore"
+msgstr ""
+
+#: lib/web/medication_fields.ex:59
+#, elixir-autogen, elixir-format
+msgid "Maximum daily dose"
+msgstr ""
+
+#: lib/web/medication_live.ex:614
+#, elixir-autogen, elixir-format
+msgid "Medication"
+msgstr ""
+
+#: lib/web/medication_fields.ex:61
+#, elixir-autogen, elixir-format
+msgid "Morning"
+msgstr ""
+
+#: lib/web/medication_fields.ex:64
+#, elixir-autogen, elixir-format
+msgid "Night"
+msgstr ""
+
+#: lib/web/medication_fields.ex:69
+#, elixir-autogen, elixir-format
+msgid "No"
+msgstr ""
+
+#: lib/web/medication_fields.ex:62
+#, elixir-autogen, elixir-format
+msgid "Noon"
+msgstr ""
+
+#: lib/web/medication_live.ex:592
+#: lib/web/scan_editor/components.ex:111
+#, elixir-autogen, elixir-format
+msgid "Original OCR"
+msgstr ""
+
+#: lib/web/medication_fields.ex:54
+#, elixir-autogen, elixir-format
+msgid "Package size"
+msgstr ""
+
+#: lib/web/medication_fields.ex:52
+#, elixir-autogen, elixir-format
+msgid "Reason for treatment"
+msgstr ""
+
+#: lib/web/medication_fields.ex:55
+#, elixir-autogen, elixir-format
+msgid "Route of administration"
+msgstr ""
+
+#: lib/web/medication_fields.ex:56
+#, elixir-autogen, elixir-format
+msgid "Start date"
+msgstr ""
+
+#: lib/web/medication_fields.ex:50
+#, elixir-autogen, elixir-format
+msgid "Strength %{number}"
+msgstr ""
+
+#: lib/web/medication_live.ex:614
+#, elixir-autogen, elixir-format
+msgid "Time of day"
+msgstr ""
+
+#: lib/web/medication_fields.ex:41
+#, elixir-autogen, elixir-format
+msgid "Trade name"
+msgstr ""
+
+#: lib/web/medication_fields.ex:37
+#: lib/web/scan_editor/components.ex:277
+#, elixir-autogen, elixir-format
+msgid "Unassigned"
+msgstr ""
+
+#: lib/web/medication_fields.ex:17
+#, elixir-autogen, elixir-format
+msgid "Unknown"
+msgstr ""
+
+#: lib/web/medication_live.ex:613
+#, elixir-autogen, elixir-format
+msgid "Verify the trade name or active ingredient and the dosage. Use a written schedule or all four time slots. Leave unknown values blank."
+msgstr ""
+
+#: lib/web/medication_fields.ex:68
+#, elixir-autogen, elixir-format
+msgid "Yes"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:276
+#, elixir-autogen, elixir-format
+msgid "+ Add field"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:291
+#, elixir-autogen, elixir-format
+msgid "Column %{number}, field %{slot}"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:624
+#, elixir-autogen, elixir-format
+msgid "Clear the extracted rows on this page and optimize the original again? Other pages and manual entries will stay."
+msgstr ""
+
+#: lib/web/scan_editor/pages.ex:324
+#, elixir-autogen, elixir-format
+msgid "Could not save page settings."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:404
+#, elixir-autogen, elixir-format
+msgid "Adjust table lines"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:613
+#, elixir-autogen, elixir-format
+msgid "Continue to crop"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:537
+#, elixir-autogen, elixir-format
+msgid "Crop"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:632
+#, elixir-autogen, elixir-format
+msgid "Drag around the medication list or keep the whole page."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:669
+#, elixir-autogen, elixir-format
+msgid "Enter manually"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:536
+#, elixir-autogen, elixir-format
+msgid "Image"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:538
+#: lib/web/scan_editor/components.ex:657
+#, elixir-autogen, elixir-format
+msgid "Scan"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:655
+#: lib/web/scan_editor/components.ex:690
+#, elixir-autogen, elixir-format
+msgid "Scan again"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:532
+#, elixir-autogen, elixir-format
+msgid "Scan steps"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:562
+#, elixir-autogen, elixir-format
+msgid "Straighten and enhance"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:631
+#, elixir-autogen, elixir-format
+msgid "Select an area"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:343
+#, elixir-autogen, elixir-format
+msgid "Column headings · skipped in review"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:678
+#, elixir-autogen, elixir-format
+msgid "Hide images"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:523
+#, elixir-autogen, elixir-format
+msgid "Image width"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:651
+#, elixir-autogen, elixir-format
+msgid "Next page"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:656
+#, elixir-autogen, elixir-format
+msgid "Scan all pages"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:556
+#, elixir-autogen, elixir-format
+msgid "Scanning page %{page} of %{total}…"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:678
+#, elixir-autogen, elixir-format
+msgid "Show images"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:457
+#, elixir-autogen, elixir-format
+msgid "Apply"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:181
+#, elixir-autogen, elixir-format
+msgid "Edit"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:628
+#, elixir-autogen, elixir-format
+msgid "Prepare page again"
+msgstr ""
+
+#: lib/web/scan_editor/recognition.ex:201
+#, elixir-autogen, elixir-format
+msgid "Previous entries on this page were kept."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:466
+#, elixir-autogen, elixir-format
+msgid "Replace scanned entries and their corrections on all pages? Manually added entries will be kept."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:654
+#: lib/web/scan_editor/components.ex:690
+#, elixir-autogen, elixir-format
+msgid "Rescan all pages"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:81
+#, elixir-autogen, elixir-format
+msgid "Edit entry"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:82
+#, elixir-autogen, elixir-format
+msgid "Original image section"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:101
+#, elixir-autogen, elixir-format
+msgid "Text"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:39
+#, elixir-autogen, elixir-format
+msgid "Double-click or press Enter to edit"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:442
+#, elixir-autogen, elixir-format
+msgid "Click to add a line. Drag to move it. Use × to remove it."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:259
+#, elixir-autogen, elixir-format
+msgid "Remove column line %{number}"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:258
+#, elixir-autogen, elixir-format
+msgid "Remove row line %{number}"
+msgstr ""
+
+#: lib/web/extraction_view.ex:79
+#: lib/web/scan_editor/components.ex:43
+#, elixir-autogen, elixir-format
+msgid "Check"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:86
+#, elixir-autogen, elixir-format
+msgid "Lowest word confidence: %{score}/100"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:87
+#: lib/web/scan_editor/components.ex:90
+#, elixir-autogen, elixir-format
+msgid "The OCR models disagree."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:90
+#, elixir-autogen, elixir-format
+msgid "Select a reading to edit it."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:117
+#, elixir-autogen, elixir-format
+msgid "Add a medication name to the dictionary"
+msgstr ""
+
+#: lib/web/scan_editor.ex:286
+#, elixir-autogen, elixir-format
+msgid "Could not save the name. Use one word with at least three letters, or leave it blank."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:122
+#, elixir-autogen, elixir-format
+msgid "One word only. Save adds it to the shared dictionary for future rereads."
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:119
+#, elixir-autogen, elixir-format
+msgid "Verified name"
+msgstr ""
+
+#: lib/web/medication_live.ex:565
+#: lib/web/scan_editor/components.ex:662
+#, elixir-autogen, elixir-format
+msgid "Advanced editor"
+msgstr ""
+
+#: lib/web/medication_live.ex:501
+#, elixir-autogen, elixir-format
+msgid "Are these suggested fields correct?"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:653
+#, elixir-autogen, elixir-format
+msgid "Extract medication"
+msgstr ""
+
+#: lib/web/extraction_view.ex:94
+#, elixir-autogen, elixir-format
+msgid "Extraction stopped on this page. Completed pages are saved."
+msgstr ""
+
+#: lib/web/medication_live.ex:585
+#, elixir-autogen, elixir-format
+msgid "Leave missing information blank. You will review all entries before confirming."
+msgstr ""
+
+#: lib/web/medication_live.ex:587
+#, elixir-autogen, elixir-format
+msgid "Local model suggestions"
+msgstr ""
+
+#: lib/web/extraction_view.ex:42
+#, elixir-autogen, elixir-format
+msgid "Page %{page} of %{total}"
+msgstr ""
+
+#: lib/web/medication_live.ex:244
+#, elixir-autogen, elixir-format
+msgid "Reload this case to continue."
+msgstr ""
+
+#: lib/web/extraction_view.ex:62
+#, elixir-autogen, elixir-format
+msgid "Retry page"
+msgstr ""
+
+#: lib/web/medication_live.ex:612
+#, elixir-autogen, elixir-format
+msgid "Save answer and continue"
+msgstr ""
+
+#: lib/web/medication_live.ex:591
+#, elixir-autogen, elixir-format
+msgid "Second reading"
+msgstr ""
+
+#: lib/web/medication_live.ex:499
+#, elixir-autogen, elixir-format
+msgid "The reading is uncertain. What does the original say?"
+msgstr ""
+
+#: lib/web/medication_live.ex:500
+#, elixir-autogen, elixir-format
+msgid "What dosage is written in the document?"
+msgstr ""
+
+#: lib/web/medication_live.ex:498
+#, elixir-autogen, elixir-format
+msgid "Which medication is shown here?"
+msgstr ""
+
+#: lib/web/medication_live.ex:502
+#, elixir-autogen, elixir-format
+msgid "Which package matches the document?"
+msgstr ""
+
+#: lib/web/extraction_view.ex:52
+#, elixir-autogen, elixir-format
+msgid "Amber marks uncertain readings."
+msgstr ""
+
+#: lib/web/extraction_view.ex:101
+#, elixir-autogen, elixir-format
+msgid "Checking an uncertain reading…"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:531
+#, elixir-autogen, elixir-format
+msgid "Discard edits and return"
+msgstr ""
+
+#: lib/web/extraction_view.ex:63
+#, elixir-autogen, elixir-format
+msgid "Edit this page"
+msgstr ""
+
+#: lib/web/extraction_view.ex:89
+#, elixir-autogen, elixir-format
+msgid "Extraction paused"
+msgstr ""
+
+#: lib/web/extraction_view.ex:91
+#, elixir-autogen, elixir-format
+msgid "Extraction stopped"
+msgstr ""
+
+#: lib/web/extraction_view.ex:96
+#, elixir-autogen, elixir-format
+msgid "Finding rows and columns…"
+msgstr ""
+
+#: lib/web/extraction_view.ex:102
+#, elixir-autogen, elixir-format
+msgid "Identifying medications…"
+msgstr ""
+
+#: lib/web/extraction_view.ex:67
+#, elixir-autogen, elixir-format
+msgid "Image prepared"
+msgstr ""
+
+#: lib/web/extraction_view.ex:68
+#, elixir-autogen, elixir-format
+msgid "Layout analyzed"
+msgstr ""
+
+#: lib/web/extraction_view.ex:105
+#, elixir-autogen, elixir-format
+msgid "Local AI is checking entries · %{count}"
+msgstr ""
+
+#: lib/web/extraction_view.ex:60
+#, elixir-autogen, elixir-format
+msgid "Pause"
+msgstr ""
+
+#: lib/web/extraction_view.ex:65
+#, elixir-autogen, elixir-format
+msgid "Pause after this operation, or stop now and keep the last saved results."
+msgstr ""
+
+#: lib/web/extraction_view.ex:88
+#, elixir-autogen, elixir-format
+msgid "Pausing after this operation…"
+msgstr ""
+
+#: lib/web/extraction_view.ex:108
+#, elixir-autogen, elixir-format
+msgid "Preparing the selected area…"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:652
+#, elixir-autogen, elixir-format
+msgid "Read this page"
+msgstr ""
+
+#: lib/web/extraction_view.ex:99
+#, elixir-autogen, elixir-format
+msgid "Reading cell %{index} of %{total}…"
+msgstr ""
+
+#: lib/web/extraction_view.ex:62
+#, elixir-autogen, elixir-format
+msgid "Resume"
+msgstr ""
+
+#: lib/web/scan_editor/components.ex:379
+#, elixir-autogen, elixir-format
+msgid "Save page and continue"
+msgstr ""
+
+#: lib/web/extraction_view.ex:76
+#, elixir-autogen, elixir-format
+msgid "Saved entries · %{count}"
+msgstr ""
+
+#: lib/web/extraction_view.ex:107
+#, elixir-autogen, elixir-format
+msgid "Searching the local catalog…"
+msgstr ""
+
+#: lib/web/extraction_view.ex:44
+#, elixir-autogen, elixir-format
+msgid "Selected area"
+msgstr ""
+
+#: lib/web/extraction_view.ex:61
+#, elixir-autogen, elixir-format
+msgid "Stop"
+msgstr ""
+
+#: lib/web/extraction_view.ex:90
+#, elixir-autogen, elixir-format
+msgid "Stopping…"
+msgstr ""
+
+#: lib/web/extraction_view.ex:69
+#, elixir-autogen, elixir-format
+msgid "Text extracted · %{rows} rows × %{columns} columns"
+msgstr ""
+
+#: lib/web/extraction_view.ex:72
+#, elixir-autogen, elixir-format
+msgid "Text read on this page"
+msgstr ""
+
+#: lib/web/extraction_view.ex:82
+#, elixir-autogen, elixir-format
+msgid "You can close this tab and reopen the case later."
+msgstr ""

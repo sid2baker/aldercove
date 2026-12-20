@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "tutor": {
+      "commit": "43b403fea79aeadbd2874491a59d39bf6e0389a5",
+      "computedHash": "bcf368d3fe9ffdc629b2037d7384ec08f392edcfdd9e851044a6cdc901010eb6",
+      "skillPath": "skills/tutor/SKILL.md",
+      "source": "worktutor/skills",
+      "sourceType": "github"
+    },
+    "work": {
+      "commit": "43b403fea79aeadbd2874491a59d39bf6e0389a5",
+      "computedHash": "be45403929690cfe8d8fb32ce99aed9d545c2c50e7a4e069ba3df445c6d16b61",
+      "skillPath": "skills/work/SKILL.md",
+      "source": "worktutor/skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

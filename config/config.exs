@@ -1,45 +1,48 @@
 import Config
+config :ash_jido, :actor_resolver, Aldercove.AgentActor
+config :ash, :default_string_length_count, :codepoints
 
-config :workspace,
-  ecto_repos: [Workspace.Repo],
-  generators: [timestamp_type: :utc_datetime]
+config :aldercove,
+  ash_domains: [Aldercove.Access, Aldercove.Scanning, Aldercove.Medication],
+  ecto_repos: [Aldercove.Repo]
 
-config :workspace, Workspace.Repo,
-  journal_mode: :wal,
-  secure_delete: :on,
+config :aldercove, Aldercove.Repo,
+  database: Path.expand("../data/workspace.db", __DIR__),
+  pool_size: 1,
   default_transaction_mode: :immediate,
-  busy_timeout: 5_000,
   log: false
 
-config :workspace, WorkspaceWeb.Endpoint,
-  url: [host: "localhost"],
-  adapter: Bandit.PhoenixAdapter,
-  render_errors: [
-    formats: [html: WorkspaceWeb.ErrorHTML, json: WorkspaceWeb.ErrorJSON],
-    layout: false
-  ],
-  live_view: [signing_salt: "wP9sLr7h"],
-  pubsub_server: Workspace.PubSub
+config :ash_jido, :actor_resolver, Aldercove.AgentActor
+config :ash, :include_embedded_source_by_default?, false
+
+if config_env() == :test do
+  config :aldercove, Aldercove.Repo, database: ":memory:", journal_mode: :memory
+
+  config :aldercove,
+         :medication_words,
+         Path.join(System.tmp_dir!(), "ald-words-#{System.pid()}.txt")
+
+  config :aldercove, key: :crypto.strong_rand_bytes(32)
+end
 
 config :phoenix, :json_library, Jason
-# Log only matched routes and explicit account events, including in development.
 config :phoenix, :filter_parameters, {:keep, []}
-config :phoenix, :logger, false
 
-config :logger, :default_formatter,
-  format: "$time $metadata[$level] $message\n",
-  metadata: [
-    :request_id,
-    :event,
-    :actor_id,
-    :subject_id,
-    :audit_id,
-    :user_id,
-    :permission,
-    :method,
-    :route,
-    :status,
-    :duration_ms
+config :aldercove, Aldercove.Web.Endpoint,
+  adapter: Bandit.PhoenixAdapter,
+  url: [host: "localhost"],
+  http: [ip: {127, 0, 0, 1}, port: 4000],
+  pubsub_server: Aldercove.PubSub,
+  live_view: [signing_salt: "aldercove-live"],
+  render_errors: [
+    formats: [html: Aldercove.Web.ErrorHTML, json: Aldercove.Web.ErrorJSON],
+    layout: false,
+    log: false
   ]
 
-import_config "#{config_env()}.exs"
+if config_env() == :test do
+  config :aldercove, Aldercove.Web.Endpoint,
+    secret_key_base: Base.encode64(:crypto.strong_rand_bytes(64))
+end
+
+config :mishka_gervaz, :gettext_backend, Aldercove.Web.Gettext

@@ -1,8 +1,0 @@
-#!/bin/sh
-set -eu
-
-subject=$(head -n 1 "$1")
-if ! printf '%s\n' "$subject" | grep -Eq '^[a-z][a-z0-9-]*(\([^()[:space:]]+\))?!?: [^[:space:]]'; then
-  echo 'Use a Conventional Commit subject, e.g. fix(roles): refresh permissions after assignment' >&2
-  exit 1
-fi
